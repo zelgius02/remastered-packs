@@ -1,0 +1,769 @@
+{
+ "format": 1,
+ "packs": {
+  "ui": {
+   "version": 1,
+   "sizes": {
+    "-": {
+     "unpacked": 20111342,
+     "files": [
+      {
+       "name": "ui-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/ui-v1-1.tar.xz",
+       "size": 18521048,
+       "sha256": "2194b508a1786da07dd035aa2731b89fcf945ccbffb412926df05df8970f0e0d"
+      }
+     ]
+    }
+   }
+  },
+  "maps": {
+   "version": 1,
+   "sizes": {
+    "1080p": {
+     "unpacked": 2017174656,
+     "files": [
+      {
+       "name": "maps-1080p-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-1.tar.xz",
+       "size": 171625596,
+       "sha256": "3ea5607de54b74d22702fd789afdc46d2434448d12a9898e651138a40d65e72a"
+      },
+      {
+       "name": "maps-1080p-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-2.tar.xz",
+       "size": 138506288,
+       "sha256": "35064aea55c4886b57e6d03b6b12cc959b858392dedf6ca7c2784c52d5432b66"
+      },
+      {
+       "name": "maps-1080p-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-3.tar.xz",
+       "size": 162238504,
+       "sha256": "f9e13cd7fa1d304d2816bbc12417fd0ce7f1be1c035e561471ce1d3bbee9338a"
+      },
+      {
+       "name": "maps-1080p-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-4.tar.xz",
+       "size": 143842432,
+       "sha256": "7a9d02170dfb884d2746af77ec39ea9be58892f6dc2a1aaf02298f84c921d6e8"
+      },
+      {
+       "name": "maps-1080p-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-5.tar.xz",
+       "size": 147063328,
+       "sha256": "e52d46eced8a1eb69d96c49380acf7d5f7d507a085b4d6b43c29418bdca5bc54"
+      },
+      {
+       "name": "maps-1080p-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-6.tar.xz",
+       "size": 160679960,
+       "sha256": "cf48810f0fdc499312ed1abb636798f718e8d616778f169c952e4ac94f93cc7b"
+      },
+      {
+       "name": "maps-1080p-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-7.tar.xz",
+       "size": 158633276,
+       "sha256": "17838aa6c24e67b014e2a0df9de89e626b7636aa83f04dec47974dcb1d6f9b4d"
+      },
+      {
+       "name": "maps-1080p-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-8.tar.xz",
+       "size": 112374496,
+       "sha256": "71695c756bb3863e04bcb5c792733becd93544a4ba7266a4a23a2d3f8c6e944a"
+      }
+     ]
+    },
+    "1440p": {
+     "unpacked": 3384916416,
+     "files": [
+      {
+       "name": "maps-1440p-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-1.tar.xz",
+       "size": 192249264,
+       "sha256": "6316b6918acae02f1c054ec1a7dcdc54c6aa22e1e5fbfbfcc37cc402ea46b7b7"
+      },
+      {
+       "name": "maps-1440p-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-2.tar.xz",
+       "size": 193146108,
+       "sha256": "8e4d2f4055ca1fcde675fcc6a940eecb146a7887c3be33e0a79b055e3b5bff36"
+      },
+      {
+       "name": "maps-1440p-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-3.tar.xz",
+       "size": 161087512,
+       "sha256": "cbd5c8a91089bf70252ad3049a9fccc62c7d98b589230ce4725fcc4ab6d277e3"
+      },
+      {
+       "name": "maps-1440p-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-4.tar.xz",
+       "size": 152630136,
+       "sha256": "6ce63e6ccae694a0727daec176dc026adbc5a24b57e79e496e78b4b1fce5508a"
+      },
+      {
+       "name": "maps-1440p-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-5.tar.xz",
+       "size": 192293200,
+       "sha256": "f6e3bb940290375a5ed7a5739b57936241a0e069f0e6f8099e0c581f1a973581"
+      },
+      {
+       "name": "maps-1440p-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-6.tar.xz",
+       "size": 150786372,
+       "sha256": "c46b2fef6c7cc14b6cf2eb05d0e9bff09f6164b70f20cad8f77f1702facad2b4"
+      },
+      {
+       "name": "maps-1440p-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-7.tar.xz",
+       "size": 176576928,
+       "sha256": "5f71f1a1e4b495867d53c1de065630d6a3d170a1296786c962c0a917017f69e6"
+      },
+      {
+       "name": "maps-1440p-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-8.tar.xz",
+       "size": 176349968,
+       "sha256": "9842df40452989ac4f0e57cdb1779eb79815085827d29f1014b4011beb7f57c1"
+      },
+      {
+       "name": "maps-1440p-v1-9.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-9.tar.xz",
+       "size": 184801472,
+       "sha256": "20966b95086da8d99eb5c3bb9b4346c94c9613f0988ad39cb4852d3c8d3b4fef"
+      },
+      {
+       "name": "maps-1440p-v1-10.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-10.tar.xz",
+       "size": 181654484,
+       "sha256": "8777c7d7cbcb150c59ccff80607d30022b703266b86a4d3feaf4255aad95e0b6"
+      },
+      {
+       "name": "maps-1440p-v1-11.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-11.tar.xz",
+       "size": 169118640,
+       "sha256": "f51ba2787b6a15164f857f92ac49054c0b796befd6c2a8e83fc103facfc80761"
+      },
+      {
+       "name": "maps-1440p-v1-12.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-12.tar.xz",
+       "size": 126902656,
+       "sha256": "85c4633c26e9896215f389f10c72e67b9c87b99c289374e82901e00a085a5414"
+      }
+     ]
+    },
+    "full": {
+     "unpacked": 7819469539,
+     "files": [
+      {
+       "name": "maps-4k-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-1.tar.xz",
+       "size": 235971424,
+       "sha256": "442e65f5869ac7d0e1a7a81ac28bae198a600ff0220287ae8e6fd6b2a20c4ace"
+      },
+      {
+       "name": "maps-4k-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-2.tar.xz",
+       "size": 164447236,
+       "sha256": "32c48486d1a6f812cc9230cb3e68bd98b79e479d341f16aac295a507e0adde45"
+      },
+      {
+       "name": "maps-4k-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-3.tar.xz",
+       "size": 221182208,
+       "sha256": "dc1db1e771c3b330a6f8a7601b3f094fa6f054d667af2555352a2dde0d99bc4c"
+      },
+      {
+       "name": "maps-4k-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-4.tar.xz",
+       "size": 101085548,
+       "sha256": "13d4d73f5f3d689f3d4f47e9c4563fdb2185da3c7c3021c81b10885d5646b73e"
+      },
+      {
+       "name": "maps-4k-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-5.tar.xz",
+       "size": 139631016,
+       "sha256": "24a33dbeadf25e78cf23313bb8bbd3f63f00e546bac037036f042cdf5a5e45b6"
+      },
+      {
+       "name": "maps-4k-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-6.tar.xz",
+       "size": 111319200,
+       "sha256": "f121642bc5e3423436535c8f0f82c9a1b0f1ac238170d0f7b9da1eb7192f7f67"
+      },
+      {
+       "name": "maps-4k-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-7.tar.xz",
+       "size": 186417168,
+       "sha256": "715796e6404e6844c90f40cfc6ec98f1fda777ed4abafb672503abcfa21f61bf"
+      },
+      {
+       "name": "maps-4k-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-8.tar.xz",
+       "size": 118194280,
+       "sha256": "320458b38fff6439c111a301f96ebb3f83af351193c850d5a8ba8c15f59008a4"
+      },
+      {
+       "name": "maps-4k-v1-9.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-9.tar.xz",
+       "size": 138007820,
+       "sha256": "3299203ceff618e381b18cdf5032e1c646a1338b3516558e2d42515a12b41e97"
+      },
+      {
+       "name": "maps-4k-v1-10.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-10.tar.xz",
+       "size": 181610148,
+       "sha256": "6d271eed31bad125252a99055f2243e0bc154f219c230d90583c4f0578c8020c"
+      },
+      {
+       "name": "maps-4k-v1-11.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-11.tar.xz",
+       "size": 173817376,
+       "sha256": "81a13dc6b8ec85c2a01ca003e6d67a921ba4b1d8e4bb1890e28bcc0871aa242b"
+      },
+      {
+       "name": "maps-4k-v1-12.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-12.tar.xz",
+       "size": 114382256,
+       "sha256": "4f1d003686395a2055dae5995e6be223ca2ef52f1b4c355a6a99fcc058ccab59"
+      },
+      {
+       "name": "maps-4k-v1-13.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-13.tar.xz",
+       "size": 160550396,
+       "sha256": "608f86923d43ff0656f113cd73affc7ef37648f96dec102f19eb8a9ccbce84c2"
+      },
+      {
+       "name": "maps-4k-v1-14.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-14.tar.xz",
+       "size": 150278420,
+       "sha256": "cd70bcfb13d1a8b6b5d8bb0b6bd9971a6f8a1a1b90b852945301158388866291"
+      },
+      {
+       "name": "maps-4k-v1-15.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-15.tar.xz",
+       "size": 195762672,
+       "sha256": "035913eca7a459205421875e46d54ed42ad345e0706346bdb862b4c911775723"
+      },
+      {
+       "name": "maps-4k-v1-16.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-16.tar.xz",
+       "size": 108327828,
+       "sha256": "dab5e57d631cf7882745aceb1f3460f9904fb3a929e34f011a2a30e69a13e018"
+      },
+      {
+       "name": "maps-4k-v1-17.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-17.tar.xz",
+       "size": 171585160,
+       "sha256": "37237376560066a9361d7613b3939c22dfa1de6b09c9759852f51c3cb07e9515"
+      },
+      {
+       "name": "maps-4k-v1-18.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-18.tar.xz",
+       "size": 164638020,
+       "sha256": "1f555a6673b153a2df830d3fac32d31b53442920c1e2ce945fbe02dae5420bd1"
+      },
+      {
+       "name": "maps-4k-v1-19.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-19.tar.xz",
+       "size": 196879672,
+       "sha256": "de3a4ba5874389a3ef78cc2f1db70e31f31403eac88bc933afe75caed6e67c63"
+      },
+      {
+       "name": "maps-4k-v1-20.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-20.tar.xz",
+       "size": 128425152,
+       "sha256": "d0beefb1dd530fd3d6a415d328b4650c3bf6f9d3c6748c3a39a12d2609b12707"
+      },
+      {
+       "name": "maps-4k-v1-21.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-21.tar.xz",
+       "size": 153356056,
+       "sha256": "fe10275f970139bd7c223ad5a59d3fc81fb801c03830c65db48f2fb066348385"
+      },
+      {
+       "name": "maps-4k-v1-22.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-22.tar.xz",
+       "size": 203525608,
+       "sha256": "7eac29e785be14a38f43a40f44ee8e6f2bfbfd5c7452c3d3506fe67da9e86622"
+      },
+      {
+       "name": "maps-4k-v1-23.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-23.tar.xz",
+       "size": 187331628,
+       "sha256": "b3a17e93896beb5b8718f130635676f2b7ecb5b9d7ecb807a662207ed462a39f"
+      },
+      {
+       "name": "maps-4k-v1-24.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-24.tar.xz",
+       "size": 119649820,
+       "sha256": "bdb904521e4ffda539c0b04b803d720910abd5fedaf59de6454f0a3c6fe8c04f"
+      },
+      {
+       "name": "maps-4k-v1-25.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-25.tar.xz",
+       "size": 174064412,
+       "sha256": "4eeb2aa955359f4e52329c0cf44ecdb808742ac6e78dbafe94c779f6a006b21d"
+      },
+      {
+       "name": "maps-4k-v1-26.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-26.tar.xz",
+       "size": 171226080,
+       "sha256": "f6fcbdf06b852f2d60946b080ce922f0e747010553d2610d005173c04a99c3cd"
+      },
+      {
+       "name": "maps-4k-v1-27.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-27.tar.xz",
+       "size": 151823120,
+       "sha256": "a063414fb1014b29097faa272800fb2b4c89af4c3777ac324f9d102c1d7778c8"
+      },
+      {
+       "name": "maps-4k-v1-28.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-28.tar.xz",
+       "size": 8934164,
+       "sha256": "a5b4a5fc3e7ad88ac4b3926249ec17515569298a51c50d759a7203d4acbf4b23"
+      }
+     ]
+    }
+   }
+  },
+  "arenas": {
+   "version": 1,
+   "sizes": {
+    "1080p": {
+     "unpacked": 3091680301,
+     "files": [
+      {
+       "name": "arenas-1080p-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-1.tar.xz",
+       "size": 160128788,
+       "sha256": "601cec7d9037a3a4cb7bc412202706828fe7715a35492fada3f0054106461d51"
+      },
+      {
+       "name": "arenas-1080p-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-2.tar.xz",
+       "size": 161416852,
+       "sha256": "6797d362073f565489c1f583ec8a4b1d82927b7d895e86a99baaa0763101d13a"
+      },
+      {
+       "name": "arenas-1080p-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-3.tar.xz",
+       "size": 175519096,
+       "sha256": "8633c3f5f2d5413272212b47b6fe97f72c1697b910cc8272142a42f49b41d154"
+      },
+      {
+       "name": "arenas-1080p-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-4.tar.xz",
+       "size": 122224336,
+       "sha256": "3fe810cd5d7b2426c833515d2358a9e97a202d496c72c6d0d3f39e8d41598b8e"
+      },
+      {
+       "name": "arenas-1080p-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-5.tar.xz",
+       "size": 155245644,
+       "sha256": "171917b7b1b887003fc2d761c13f78c9a236907634b7bc3c866a36ac9c653073"
+      },
+      {
+       "name": "arenas-1080p-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-6.tar.xz",
+       "size": 167457824,
+       "sha256": "ac709421cbda87cd6799c7d7b207972bce6164e45d3582e72e46a7213264e2ca"
+      },
+      {
+       "name": "arenas-1080p-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-7.tar.xz",
+       "size": 159910652,
+       "sha256": "c5c22eeacd9359b261af717b90065453eb6a048acf9bf732513be20b177ab6c6"
+      },
+      {
+       "name": "arenas-1080p-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-8.tar.xz",
+       "size": 169324732,
+       "sha256": "115df4340263550915e638d5d8d8a9b932233e0c21d1d8f73f59b4ddc34c9d7c"
+      },
+      {
+       "name": "arenas-1080p-v1-9.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-9.tar.xz",
+       "size": 169052092,
+       "sha256": "eafafa8d360e817ed8ca25afe3869da3a3d960e61a0325e4033796bc75de750e"
+      },
+      {
+       "name": "arenas-1080p-v1-10.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-10.tar.xz",
+       "size": 163729392,
+       "sha256": "d55943de29a904593803a959944fa80f29a35a0fcc060fc26d9a142a53fcff3a"
+      },
+      {
+       "name": "arenas-1080p-v1-11.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1080p-v1-11.tar.xz",
+       "size": 124728980,
+       "sha256": "c958c97e413ab64e877010fb8412c2c2117cf5f1e948638bc029387692e8a167"
+      }
+     ]
+    },
+    "1440p": {
+     "unpacked": 5225470957,
+     "files": [
+      {
+       "name": "arenas-1440p-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-1.tar.xz",
+       "size": 173868128,
+       "sha256": "5a351efb17f97ea372d67e7bb0240b88abe63bb981364f07bca292f48a7c0072"
+      },
+      {
+       "name": "arenas-1440p-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-2.tar.xz",
+       "size": 137698316,
+       "sha256": "a47548e0f11abb84473590f496a70d6d63538e18050943895b409a467777c9a2"
+      },
+      {
+       "name": "arenas-1440p-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-3.tar.xz",
+       "size": 161021272,
+       "sha256": "2eb11008a854749795f7f58da8bd179da1f4f010f6464c851a5f28abbb784cda"
+      },
+      {
+       "name": "arenas-1440p-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-4.tar.xz",
+       "size": 177643296,
+       "sha256": "149b180bb3ffc51b270672dbe0ed98a538554a62778e05c5d33aa7ef448475b5"
+      },
+      {
+       "name": "arenas-1440p-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-5.tar.xz",
+       "size": 179709196,
+       "sha256": "5bdcc14365375b20f0d5944c4e60704b225039b0ef0765c7c6f38ba16367b7ee"
+      },
+      {
+       "name": "arenas-1440p-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-6.tar.xz",
+       "size": 133800088,
+       "sha256": "dc06fadaad889a3ab9c2b14bd7205c1b2d71af1abad801b3dbc1813ad686b919"
+      },
+      {
+       "name": "arenas-1440p-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-7.tar.xz",
+       "size": 138070628,
+       "sha256": "e02894be33e29c0f650940541f21311eec671068836025ec2216a65986376bed"
+      },
+      {
+       "name": "arenas-1440p-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-8.tar.xz",
+       "size": 120714740,
+       "sha256": "f4350a339cd6e06084967d5fbcf49d9f78bbddc933ee4c39d553d281df686e04"
+      },
+      {
+       "name": "arenas-1440p-v1-9.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-9.tar.xz",
+       "size": 188802440,
+       "sha256": "b068e8dee0e5dc5af0d03fbb17257fae9585fab128ecba8b4bc620cc9dcc9c98"
+      },
+      {
+       "name": "arenas-1440p-v1-10.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-10.tar.xz",
+       "size": 163816784,
+       "sha256": "91a01d0da2da49cc210abe134bd3b72131d0a6650f3a87942c71b68e9ab0e766"
+      },
+      {
+       "name": "arenas-1440p-v1-11.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-11.tar.xz",
+       "size": 153258916,
+       "sha256": "f2fa2cad94b92e3f838a64e4789f62256c7286307b1951804265d6740bded62a"
+      },
+      {
+       "name": "arenas-1440p-v1-12.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-12.tar.xz",
+       "size": 176751872,
+       "sha256": "adef3e6ce5944b888e42d5b0a8eeb09b86cd9b5b9538b5e69eb7c41e95c72c81"
+      },
+      {
+       "name": "arenas-1440p-v1-13.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-13.tar.xz",
+       "size": 170593696,
+       "sha256": "590aded4bcf724e8f978e83f62aebf89b45d110a6df10c4c713e870db5c7662b"
+      },
+      {
+       "name": "arenas-1440p-v1-14.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-14.tar.xz",
+       "size": 142793404,
+       "sha256": "2dee484f002202dedbb4c2767f4cfb6cc9a95d082fd352508a3d3221af6af1f3"
+      },
+      {
+       "name": "arenas-1440p-v1-15.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-15.tar.xz",
+       "size": 156000652,
+       "sha256": "ae7459f15accb0a476d4c32b0361146e8216b9f1cfa2086f70aec75f5be6f282"
+      },
+      {
+       "name": "arenas-1440p-v1-16.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-16.tar.xz",
+       "size": 185683280,
+       "sha256": "aa009e938ff4d01fd015ce9712b911db9477d00827e0a6e5c6355330a4039ed2"
+      },
+      {
+       "name": "arenas-1440p-v1-17.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-17.tar.xz",
+       "size": 160918788,
+       "sha256": "40a061d421bcf8e1231fd62c28119fbc5dfd442579eb22e68b11bf8f833f8b1a"
+      },
+      {
+       "name": "arenas-1440p-v1-18.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-18.tar.xz",
+       "size": 126044588,
+       "sha256": "20949f6de2873f1010a61bea41afe38ef331a82e615aaeb7a4737355d9abf793"
+      },
+      {
+       "name": "arenas-1440p-v1-19.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-1440p-v1-19.tar.xz",
+       "size": 165361704,
+       "sha256": "d6a887e8cf6c51d3c47f31a4a96838f94552128d419d130a7a9f23c51837d076"
+      }
+     ]
+    },
+    "full": {
+     "unpacked": 11309370413,
+     "files": [
+      {
+       "name": "arenas-4k-v1-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-1.tar.xz",
+       "size": 145094624,
+       "sha256": "5284c0cd045f4f3df7b7b7dee373c3082c9187b80420647351d72e4a781ef37d"
+      },
+      {
+       "name": "arenas-4k-v1-2.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-2.tar.xz",
+       "size": 164066644,
+       "sha256": "fccc560b2709da9891b0d640f79a6eaf78d7255b7e2361ca975a1139ff207542"
+      },
+      {
+       "name": "arenas-4k-v1-3.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-3.tar.xz",
+       "size": 200452032,
+       "sha256": "c4d0f389114942af6f07d2f5151acd4b9a06fafc3b31152dd0edc6119892698f"
+      },
+      {
+       "name": "arenas-4k-v1-4.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-4.tar.xz",
+       "size": 127261180,
+       "sha256": "4c061585f9ef45652b1a8ffadec0771b6a050c98ccbeb24c88e9f2034f26a820"
+      },
+      {
+       "name": "arenas-4k-v1-5.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-5.tar.xz",
+       "size": 166685848,
+       "sha256": "6552ccdec485a48abee4a335aee3c9b512f519a9958c1dee1a0c42c8aacb0818"
+      },
+      {
+       "name": "arenas-4k-v1-6.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-6.tar.xz",
+       "size": 163402260,
+       "sha256": "6df33308580a99a0b23eaa17e46ef2f1e7ebb30913781c8deb6f678fff56a1f8"
+      },
+      {
+       "name": "arenas-4k-v1-7.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-7.tar.xz",
+       "size": 134835240,
+       "sha256": "69515ee609ff768b411f3435ab1f087fde86c36858f9d5c979799303651e3f51"
+      },
+      {
+       "name": "arenas-4k-v1-8.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-8.tar.xz",
+       "size": 193962400,
+       "sha256": "a30c5fcdbb463195928f414b41e3253f013794860d55cb6456b73dc3222443dd"
+      },
+      {
+       "name": "arenas-4k-v1-9.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-9.tar.xz",
+       "size": 156336516,
+       "sha256": "d2e9b7916c6f3291722fd647c48c96cbaecab25394876c375e1a9b10cbdebf68"
+      },
+      {
+       "name": "arenas-4k-v1-10.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-10.tar.xz",
+       "size": 177705544,
+       "sha256": "35f58453e08331a00bfe76294fd2a2ba736eb07a86b5e255553ebfdc159321f5"
+      },
+      {
+       "name": "arenas-4k-v1-11.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-11.tar.xz",
+       "size": 161108296,
+       "sha256": "3c89d9dffb4b8bfb917d6f3efa7579d1bf43846f092dd79d962438db557f1433"
+      },
+      {
+       "name": "arenas-4k-v1-12.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-12.tar.xz",
+       "size": 185569088,
+       "sha256": "c48d798c8470e2305f0960364b6a960b5e2d37185ab3c391b724eb8326cd275e"
+      },
+      {
+       "name": "arenas-4k-v1-13.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-13.tar.xz",
+       "size": 190666884,
+       "sha256": "70d880f4fe967cb1806ba911e9335d08abd3f9e15e91305c6dc1fbd04a4bd739"
+      },
+      {
+       "name": "arenas-4k-v1-14.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-14.tar.xz",
+       "size": 113450208,
+       "sha256": "126fb68ba05840aa2200a0b9caa58a450ea2ad785756259732144b40c0b580ee"
+      },
+      {
+       "name": "arenas-4k-v1-15.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-15.tar.xz",
+       "size": 149608704,
+       "sha256": "9d3a59c69816c60f7cb3127fde7a750286e47d5a4f2cd3f94ed6fdff51359746"
+      },
+      {
+       "name": "arenas-4k-v1-16.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-16.tar.xz",
+       "size": 98907436,
+       "sha256": "bfb7664da1c9ab165696a0499ff824dc8162e0eff50d7a3aea71a8fcfcd63009"
+      },
+      {
+       "name": "arenas-4k-v1-17.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-17.tar.xz",
+       "size": 171364528,
+       "sha256": "09a2e8de2cbadbf453e092867e73df0476b4898c8cf8e86f1a0d009e67b0b3b1"
+      },
+      {
+       "name": "arenas-4k-v1-18.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-18.tar.xz",
+       "size": 181225064,
+       "sha256": "c1cd9991ca4da3cc8fdd18ef01409fc23320d2626107156d550ca7b6f3c4c52f"
+      },
+      {
+       "name": "arenas-4k-v1-19.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-19.tar.xz",
+       "size": 194599016,
+       "sha256": "6b7b4f28bae6472ccc1fd9c31d6e452784d448e8e3d41d1f34d4d5f4e5484027"
+      },
+      {
+       "name": "arenas-4k-v1-20.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-20.tar.xz",
+       "size": 149556948,
+       "sha256": "1aa2f2b40b1cccb1a85178650c8788f4f9db38ba9458a96c4b90fe34a49b6a3c"
+      },
+      {
+       "name": "arenas-4k-v1-21.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-21.tar.xz",
+       "size": 137505892,
+       "sha256": "7acb4b7e38aefc61885be498fe6eff69f1a94f60fce5c11b20510c4e9ffc2770"
+      },
+      {
+       "name": "arenas-4k-v1-22.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-22.tar.xz",
+       "size": 129198996,
+       "sha256": "660b1bc2306c3774f3f8209847a4f21bec2a673da9c5099ebe9a4ad62493cfb9"
+      },
+      {
+       "name": "arenas-4k-v1-23.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-23.tar.xz",
+       "size": 207080552,
+       "sha256": "79926f94f004716727d087d9ba0ee397ab2c56ef9f30675d2bb57ac12a46ff87"
+      },
+      {
+       "name": "arenas-4k-v1-24.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-24.tar.xz",
+       "size": 164602728,
+       "sha256": "edcc3d8cbb66083acf06b17693a45e21d93e26596b9a1f770e3f92767576efd5"
+      },
+      {
+       "name": "arenas-4k-v1-25.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-25.tar.xz",
+       "size": 168841720,
+       "sha256": "17ad4725f507acf4edb73e8c784615f5e6df560d43bae59419885fd6ac3feddd"
+      },
+      {
+       "name": "arenas-4k-v1-26.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-26.tar.xz",
+       "size": 154478812,
+       "sha256": "2d454854896329c1f4710ea7c0b7f8d6c8c8b330de04cea49d8c79231c6fb919"
+      },
+      {
+       "name": "arenas-4k-v1-27.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-27.tar.xz",
+       "size": 182795336,
+       "sha256": "34f4c4ac42e2c367418c624ff738ac3e69bfa172685786ee1987beb04a70edbc"
+      },
+      {
+       "name": "arenas-4k-v1-28.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-28.tar.xz",
+       "size": 156734368,
+       "sha256": "0047539edd971a14d15d6a93694142105d4d044b50b19aab717510ba48cd37a6"
+      },
+      {
+       "name": "arenas-4k-v1-29.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-29.tar.xz",
+       "size": 155380084,
+       "sha256": "ec8f650eeaa773b55ea39d2b019ac917940aad85d6ccfaf0a0536be8bd4eec54"
+      },
+      {
+       "name": "arenas-4k-v1-30.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-30.tar.xz",
+       "size": 158623332,
+       "sha256": "2a1336a7a682b69a8b3cdf0d286dd324819db57de635e15a89ca74fd94bb9a14"
+      },
+      {
+       "name": "arenas-4k-v1-31.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-31.tar.xz",
+       "size": 161138288,
+       "sha256": "b4afb64c5d606f467828f901f00a13c6842b198d47b29d690edcac0784e10c0c"
+      },
+      {
+       "name": "arenas-4k-v1-32.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-32.tar.xz",
+       "size": 174247824,
+       "sha256": "29fc35860e890ee1805c00bccba8c955c952849fa95f5b8ff75a17ca68dee0f5"
+      },
+      {
+       "name": "arenas-4k-v1-33.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-33.tar.xz",
+       "size": 180137372,
+       "sha256": "a4909e3c7d0b11a99c678b423aa99042cae7894f9ae3b59843b00f6fb7796de8"
+      },
+      {
+       "name": "arenas-4k-v1-34.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-34.tar.xz",
+       "size": 178915132,
+       "sha256": "3ab26731df98099f696d0f7d0c8ff3fd780211f25ad7db1f3b1476018ec98e20"
+      },
+      {
+       "name": "arenas-4k-v1-35.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-35.tar.xz",
+       "size": 215906092,
+       "sha256": "9cf0c90c2f255492f96aff2406f81c0d14c18071e001b094c752764a8a3200b8"
+      },
+      {
+       "name": "arenas-4k-v1-36.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-36.tar.xz",
+       "size": 140149360,
+       "sha256": "a006a6fa3b59487113b0054d4b39bcf89960874592e360e559b782431e452750"
+      },
+      {
+       "name": "arenas-4k-v1-37.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-37.tar.xz",
+       "size": 170950740,
+       "sha256": "400b831b131a7adffae9b697e6e084137f351eb5193be8d43f4bfe8b92a85d96"
+      },
+      {
+       "name": "arenas-4k-v1-38.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-38.tar.xz",
+       "size": 102326268,
+       "sha256": "fd53fd4ef69703447a0c4d817cd5dae7beceb39e8d3493c856a4d73eb5d93a7e"
+      },
+      {
+       "name": "arenas-4k-v1-39.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-39.tar.xz",
+       "size": 145778108,
+       "sha256": "57ffc138406f1daeae8fa399dd2b8c04f6d1fac81b7bd01b9acebf8df9cb7c54"
+      },
+      {
+       "name": "arenas-4k-v1-40.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/arenas-4k-v1-40.tar.xz",
+       "size": 154792652,
+       "sha256": "3c9eb31a9491fcb83f4d286d9919fed3f7426df825c93f5798fcc3d2cc96d4b0"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
