@@ -18,7 +18,7 @@
    }
   },
   "maps": {
-   "version": 1,
+   "version": 2,
    "sizes": {
     "1080p": {
      "unpacked": 2017174656,
@@ -48,12 +48,6 @@
        "sha256": "7a9d02170dfb884d2746af77ec39ea9be58892f6dc2a1aaf02298f84c921d6e8"
       },
       {
-       "name": "maps-1080p-v1-5.tar.xz",
-       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-5.tar.xz",
-       "size": 147063328,
-       "sha256": "e52d46eced8a1eb69d96c49380acf7d5f7d507a085b4d6b43c29418bdca5bc54"
-      },
-      {
        "name": "maps-1080p-v1-6.tar.xz",
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-6.tar.xz",
        "size": 160679960,
@@ -70,6 +64,12 @@
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1080p-v1-8.tar.xz",
        "size": 112374496,
        "sha256": "71695c756bb3863e04bcb5c792733becd93544a4ba7266a4a23a2d3f8c6e944a"
+      },
+      {
+       "name": "maps-1080p-v2-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v2/maps-1080p-v2-1.tar.xz",
+       "size": 146896696,
+       "sha256": "623e7ff8e9d90a4155660ab5c44f580d17bd776ac890b5950e8e415ad21391b9"
       }
      ]
     },
@@ -119,12 +119,6 @@
        "sha256": "5f71f1a1e4b495867d53c1de065630d6a3d170a1296786c962c0a917017f69e6"
       },
       {
-       "name": "maps-1440p-v1-8.tar.xz",
-       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-8.tar.xz",
-       "size": 176349968,
-       "sha256": "9842df40452989ac4f0e57cdb1779eb79815085827d29f1014b4011beb7f57c1"
-      },
-      {
        "name": "maps-1440p-v1-9.tar.xz",
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-9.tar.xz",
        "size": 184801472,
@@ -147,6 +141,12 @@
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-1440p-v1-12.tar.xz",
        "size": 126902656,
        "sha256": "85c4633c26e9896215f389f10c72e67b9c87b99c289374e82901e00a085a5414"
+      },
+      {
+       "name": "maps-1440p-v2-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v2/maps-1440p-v2-1.tar.xz",
+       "size": 176041720,
+       "sha256": "c178a44da9fa2820401b3522ba1f7e778d84895f7fd44febb25c4be10b4fee9d"
       }
      ]
     },
@@ -250,12 +250,6 @@
        "sha256": "dab5e57d631cf7882745aceb1f3460f9904fb3a929e34f011a2a30e69a13e018"
       },
       {
-       "name": "maps-4k-v1-17.tar.xz",
-       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-17.tar.xz",
-       "size": 171585160,
-       "sha256": "37237376560066a9361d7613b3939c22dfa1de6b09c9759852f51c3cb07e9515"
-      },
-      {
        "name": "maps-4k-v1-18.tar.xz",
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-18.tar.xz",
        "size": 164638020,
@@ -320,6 +314,12 @@
        "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/maps-4k-v1-28.tar.xz",
        "size": 8934164,
        "sha256": "a5b4a5fc3e7ad88ac4b3926249ec17515569298a51c50d759a7203d4acbf4b23"
+      },
+      {
+       "name": "maps-4k-v2-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v2/maps-4k-v2-1.tar.xz",
+       "size": 170992176,
+       "sha256": "7290eec01a57a354e3fcb56e8db027bf9107296252335e1c0d3c669ecd636ac7"
       }
      ]
     }
