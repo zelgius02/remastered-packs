@@ -2,16 +2,16 @@
  "format": 1,
  "packs": {
   "ui": {
-   "version": 1,
+   "version": 2,
    "sizes": {
     "-": {
-     "unpacked": 20111342,
+     "unpacked": 20723254,
      "files": [
       {
-       "name": "ui-v1-1.tar.xz",
-       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v1/ui-v1-1.tar.xz",
-       "size": 18521048,
-       "sha256": "2194b508a1786da07dd035aa2731b89fcf945ccbffb412926df05df8970f0e0d"
+       "name": "ui-v2-1.tar.xz",
+       "url": "https://github.com/zelgius02/remastered-packs/releases/download/v3/ui-v2-1.tar.xz",
+       "size": 19132804,
+       "sha256": "0c251b8af39abf191be9afad50ebe208c51e93907e5a49a133abcbb90ea34de2"
       }
      ]
     }
